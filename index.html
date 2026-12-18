@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12261d">
+  <meta name="description" content="Presentes de Natal para fãs: figuras, anime e colecionáveis na GOOD SHI.">
+  <title>GOOD SHI — Natal de Colecionador · Figuras & Cultura Pop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announce" role="note">
+    <span class="announce-item">✦ Embrulho de presente em todas as encomendas de Natal</span>
+    <span class="announce-item announce-count" data-countdown-short>Faltam poucos dias para o Natal</span>
+    <span class="announce-item">Figuras oficiais licenciadas ✦</span>
+  </div>
+
+  <header class="topbar" id="inicio">
+    <a class="brand" href="#inicio" aria-label="GOOD SHI — início">
+      <svg class="brand-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l2.6 7.1 7.4.3-5.8 4.6 2 7.2L12 16.6l-6.2 4.1 2-7.2L2 8.9l7.4-.3z"/></svg>
+      GOOD<span>SHI</span>
+    </a>
+    <div class="search" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Pesquisa por personagem, série ou marca</span>
+    </div>
+    <a class="header-link" href="#sobre">Sobre a GOOD SHI <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <nav class="main-nav" aria-label="Categorias principais">
+    <a href="#colecao">Presentes</a>
+    <a href="#colecao">Figuras</a>
+    <a href="#guia">Guia de Natal</a>
+    <a href="#colecao">Anime</a>
+    <a href="#colecao">Novidades</a>
+    <a href="#sobre">Loja</a>
+  </nav>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-photo" role="img" aria-label="Ambiente acolhedor de inverno com luzes festivas"></div>
+      <div class="garland" aria-hidden="true"></div>
+      <canvas class="snow" aria-hidden="true"></canvas>
+
+      <div class="hero-inner">
+        <div class="hero-content">
+          <span class="overline"><i></i> Coleção de Natal · 2026</span>
+          <h1 id="hero-title">Este Natal,<br>oferece a próxima <em>obsessão.</em></h1>
+          <p>Figuras, anime e colecionáveis escolhidos a dedo para pôr debaixo da árvore e na estante de quem gostas.</p>
+          <div class="hero-actions">
+            <a class="btn btn-light" href="#colecao">Ver presentes <span aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost" href="#guia">Guia de Natal</a>
+          </div>
+        </div>
+
+        <aside class="showcase" aria-label="Destaque de Natal">
+          <div class="showcase-tag">★ Destaque de Natal</div>
+          <div class="showcase-stage">
+            <img src="images/crocodile.webp" alt="Figura S.H.Figuarts de Sir Crocodile, One Piece" width="838" height="1000">
+          </div>
+          <div class="showcase-info">
+            <div>
+              <span class="showcase-series">One Piece · S.H.Figuarts</span>
+              <strong>Sir Crocodile</strong>
+            </div>
+            <span class="showcase-price">89,90 €</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero-foot">
+        <span>As tuas séries favoritas, mais perto</span>
+        <span>01 / Coleção de Inverno</span>
+      </div>
+    </section>
+
+    <section class="countdown" aria-label="Contagem decrescente para o Natal">
+      <div class="countdown-copy">
+        <span class="section-kicker">A caminho do dia 25</span>
+        <p class="countdown-title" data-countdown-title>Faltam para o Natal</p>
+      </div>
+      <div class="countdown-clock" data-countdown>
+        <div><strong data-unit="days">00</strong><span>dias</span></div>
+        <div><strong data-unit="hours">00</strong><span>horas</span></div>
+        <div><strong data-unit="minutes">00</strong><span>min</span></div>
+        <div><strong data-unit="seconds">00</strong><span>seg</span></div>
+      </div>
+    </section>
+
+    <nav class="category-rail" aria-label="Explorar categorias">
+      <a href="#colecao"><span class="category-icon" aria-hidden="true">✳</span><span>Figuras</span></a>
+      <a href="#colecao"><span class="category-icon" aria-hidden="true">◈</span><span>Anime</span></a>
+      <a href="#colecao"><span class="category-icon" aria-hidden="true">❄</span><span>Mini figuras</span></a>
+      <a href="#colecao"><span class="category-icon" aria-hidden="true">✦</span><span>Model kits</span></a>
+      <a href="#guia"><span class="category-icon" aria-hidden="true">❖</span><span>Ideias de presente</span></a>
+    </nav>
+
+    <section class="catalogue" id="colecao" aria-labelledby="catalogue-title">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">A seleção GOOD SHI</span>
+          <h2 id="catalogue-title">Presentes para <em>fãs</em></h2>
+        </div>
+        <a href="#guia" class="quiet-link">Guia de Natal <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <a class="product-media" href="https://conbini.pt/product/34190-one-piece-shfiguarts-action-figure-sir-crocodile-marineford-18-cm-4573102721259" target="_blank" rel="noreferrer" aria-label="Ver Sir Crocodile na Conbini">
+            <img src="images/crocodile.webp" alt="Sir Crocodile, S.H.Figuarts, One Piece" width="838" height="1000" loading="lazy">
+            <span class="stock">Disponível</span>
+            <span class="ribbon">Para colecionadores</span>
+          </a>
+          <div class="product-details">
+            <span class="product-type">One Piece · Tamashii Nations · 18 cm</span>
+            <a class="product-name" href="https://conbini.pt/product/34190-one-piece-shfiguarts-action-figure-sir-crocodile-marineford-18-cm-4573102721259" target="_blank" rel="noreferrer">Sir Crocodile — S.H.Figuarts</a>
+            <div class="product-bottom">
+              <strong>89,90 €</strong>
+              <a href="https://conbini.pt/product/34190-one-piece-shfiguarts-action-figure-sir-crocodile-marineford-18-cm-4573102721259" target="_blank" rel="noreferrer">Ver produto <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a class="product-media" href="https://conbini.pt/product/34191-demon-slayer-kimetsu-no-yaiba-tekupiku-mini-figure-nezuko-kamado-10-cm-4573102736062" target="_blank" rel="noreferrer" aria-label="Ver Nezuko Kamado na Conbini">
+            <img src="images/nezuko.webp" alt="Nezuko Kamado, mini figura Tekupiku, Demon Slayer" width="640" height="1000" loading="lazy">
+            <span class="stock">Disponível</span>
+            <span class="ribbon">Presente ideal</span>
+          </a>
+          <div class="product-details">
+            <span class="product-type">Demon Slayer · Tekupiku · 10 cm</span>
+            <a class="product-name" href="https://conbini.pt/product/34191-demon-slayer-kimetsu-no-yaiba-tekupiku-mini-figure-nezuko-kamado-10-cm-4573102736062" target="_blank" rel="noreferrer">Nezuko Kamado — Mini Figura</a>
+            <div class="product-bottom">
+              <strong>29,90 €</strong>
+              <a href="https://conbini.pt/product/34191-demon-slayer-kimetsu-no-yaiba-tekupiku-mini-figure-nezuko-kamado-10-cm-4573102736062" target="_blank" rel="noreferrer">Ver produto <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a class="product-media" href="https://conbini.pt/product/34193-dandadan-shfiguarts-action-figure-okarun-transformed-ver2-15-cm-4573102697998" target="_blank" rel="noreferrer" aria-label="Ver Okarun na Conbini">
+            <img src="images/okarun.webp" alt="Okarun transformado, S.H.Figuarts, Dandadan" width="800" height="1000" loading="lazy">
+            <span class="stock">Disponível</span>
+            <span class="ribbon">Novidade</span>
+          </a>
+          <div class="product-details">
+            <span class="product-type">Dandadan · S.H.Figuarts · 15 cm</span>
+            <a class="product-name" href="https://conbini.pt/product/34193-dandadan-shfiguarts-action-figure-okarun-transformed-ver2-15-cm-4573102697998" target="_blank" rel="noreferrer">Okarun (Transformado) — Ver. 2</a>
+            <div class="product-bottom">
+              <strong>59,90 €</strong>
+              <a href="https://conbini.pt/product/34193-dandadan-shfiguarts-action-figure-okarun-transformed-ver2-15-cm-4573102697998" target="_blank" rel="noreferrer">Ver produto <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="image-credit">Fotografias de produto: Conbini.pt</p>
+    </section>
+
+    <section class="guide" id="guia" aria-labelledby="guide-title">
+      <div class="section-heading section-heading--center">
+        <div>
+          <span class="section-kicker">Guia de Natal</span>
+          <h2 id="guide-title">Um presente para <em>cada fã</em></h2>
+        </div>
+      </div>
+      <div class="guide-grid">
+        <a class="guide-card" href="#colecao">
+          <span class="guide-num">01</span>
+          <span class="guide-icon" aria-hidden="true">❄</span>
+          <strong>Para pôr na meia</strong>
+          <span>Mini figuras fofas até 30 €. Pequenas no tamanho, grandes no sorriso.</span>
+          <em>Ver ideias →</em>
+        </a>
+        <a class="guide-card" href="#colecao">
+          <span class="guide-num">02</span>
+          <span class="guide-icon" aria-hidden="true">✦</span>
+          <strong>Para o fã de anime</strong>
+          <span>Personagens das séries do momento, até 60 €, prontas para a estante.</span>
+          <em>Ver ideias →</em>
+        </a>
+        <a class="guide-card guide-card--dark" href="#colecao">
+          <span class="guide-num">03</span>
+          <span class="guide-icon" aria-hidden="true">★</span>
+          <strong>Para o colecionador</strong>
+          <span>Peças articuladas S.H.Figuarts com acessórios. O presente que fica para sempre.</span>
+          <em>Ver ideias →</em>
+        </a>
+      </div>
+    </section>
+
+    <section class="feature" aria-labelledby="feature-title">
+      <div class="feature-image" role="img" aria-label="Presentes embrulhados com laço"></div>
+      <div class="feature-copy">
+        <span class="section-kicker">Um presente com personalidade</span>
+        <h2 id="feature-title">Mais do que uma figura.<br><em>Um mundo inteiro.</em></h2>
+        <p>Para quem coleciona histórias, personagens e momentos. Embrulhamos cada peça com cuidado, para que a surpresa comece antes de abrir a caixa.</p>
+        <ul class="perks">
+          <li><span aria-hidden="true">❖</span> Embrulho de presente</li>
+          <li><span aria-hidden="true">✓</span> Figuras oficiais licenciadas</li>
+          <li><span aria-hidden="true">✉</span> Postal com mensagem</li>
+          <li><span aria-hidden="true">⌂</span> Recolha na loja em Lisboa</li>
+        </ul>
+        <a class="btn btn-dark" href="#colecao">Descobrir a seleção <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="closing" id="sobre" aria-labelledby="closing-title">
+      <svg class="closing-tree" viewBox="0 0 64 80" aria-hidden="true"><path class="tree-body" d="M32 20L18 40h8L12 58h10L6 74h52L42 58h10L38 40h8z"/><rect class="tree-trunk" x="28" y="74" width="8" height="6"/><path class="tree-star" d="M32 2l2.6 5.7 6.2.6-4.7 4.1 1.4 6.1L32 15.4l-5.5 3.1 1.4-6.1-4.7-4.1 6.2-.6z"/></svg>
+      <span class="section-kicker">GOOD SHI · Lisboa</span>
+      <h2 id="closing-title">Para fãs.<br><em>De fãs.</em></h2>
+      <p>Boas festas de toda a equipa GOOD SHI. Escolhe a próxima peça da coleção de alguém.</p>
+      <a href="#colecao" class="quiet-link">Explorar presentes <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#inicio">GOOD<span>SHI</span></a>
+    <span>Figuras · Anime · Cultura pop</span>
+    <span>Boas Festas · Portugal</span>
+  </footer>
+</body>
+</html>
